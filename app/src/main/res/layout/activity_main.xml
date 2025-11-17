@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="¡Bienvenido! Diga su Tienda:"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#303F9F"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:id="@+id/layout_stores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView_title"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="#E8EAF6">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#303F9F"
+            android:text="Opciones (Diga una):"/>
+
+        <!-- Tiendas disponibles por voz -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Mercadona"
+            android:textSize="18sp"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• McDonald's"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Taco Bell"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textView_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_stores"
+        android:layout_marginTop="20dp"
+        android:textAlignment="center"
+        android:text="Estado: Esperando..."
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:background="#E0E0E0"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/textView_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView_status"
+        android:textAlignment="center"
+        android:text="Resultado: Ninguno"
+        android:textSize="20sp"
+        android:textColor="#009688"
+        android:padding="15dp"
+        android:background="#B2DFDB"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/textView_instructions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView_result"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:text="Escuchando cada 7 segundos para la selección de tienda."/>
+
+</RelativeLayout>

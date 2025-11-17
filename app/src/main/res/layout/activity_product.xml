@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".ProductActivity">
+
+    <TextView
+        android:id="@+id/textView_store_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menú de Tienda"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#303F9F"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/textView_products"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:background="#E8EAF6"
+        android:text="Productos disponibles..."/>
+
+    <TextView
+        android:id="@+id/textView_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:textAlignment="center"
+        android:text="Estado: Escuchando producto..."
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:background="#E0E0E0"/>
+
+    <TextView
+        android:id="@+id/textView_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:text="Resultado: Ninguno"
+        android:textSize="20sp"
+        android:textColor="#FF5722"
+        android:padding="15dp"
+        android:background="#FFCCBC"
+        android:layout_marginTop="5dp"/>
+
+    <!-- Seccion Carrito -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Carrito de Compras"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#4CAF50"/>
+
+    <TextView
+        android:id="@+id/textView_cart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="100dp"
+        android:padding="10dp"
+        android:background="#C8E6C9"
+        android:text="Tu carrito está vacío."/>
+
+    <TextView
+        android:id="@+id/textView_total"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:textAlignment="viewEnd"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:text="Total: €0.00"/>
+
+    <TextView
+        android:id="@+id/textView_instructions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        android:text="Diga un producto para añadirlo, o diga 'PAGAR' para finalizar, o 'ATRAS' para volver."/>
+
+</LinearLayout>
